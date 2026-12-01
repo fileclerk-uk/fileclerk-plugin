@@ -1,6 +1,6 @@
 {
   "name": "fileclerk",
-  "version": "0.5.13",
+  "version": "0.5.14",
   "description": "UK company filing deadlines, filed figures and iXBRL validation",
   "mcpServers": {
     "fileclerk": {

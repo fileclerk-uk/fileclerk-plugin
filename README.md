@@ -1,7 +1,8 @@
-# FileClerk plugin
+# FileClerk: Companies House MCP server (hosted, no key)
 
-UK company filing deadlines, filed figures, tax calculators and iXBRL checks, from the public registers, for an AI
-assistant.
+A hosted MCP server for UK Companies House data: company filing deadlines, filed figures, officers and people with
+significant control, register checks and FileClerk's filing guides, for Claude, ChatGPT, Cursor, VS Code and any MCP
+client. Add `https://fileclerk.co.uk/mcp` and ask. There is nothing to install and no Companies House API key to get.
 
 This repository holds the public files of the plugin only: the plugin manifest, the address of the MCP server, one
 skill, one command, and the entry of the server in the MCP registry. The server itself runs at
