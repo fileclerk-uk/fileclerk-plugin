@@ -2,7 +2,7 @@
 
 A hosted MCP server for UK Companies House data: company filing deadlines, filed figures, officers and people with
 significant control, register checks and FileClerk's filing guides, for Claude, ChatGPT, Cursor, VS Code and any MCP
-client. Add `https://fileclerk.co.uk/mcp` and ask. There is nothing to install and no Companies House API key to get.
+client. It answers at `https://fileclerk.co.uk/mcp`, with no Companies House API key to get.
 
 This repository holds the public files of the plugin only: the plugin manifest, the address of the MCP server, one
 skill, one command, and the entry of the server in the MCP registry. The server itself runs at
@@ -21,21 +21,9 @@ skill, one command, and the entry of the server in the MCP registry. The server 
 
 Examples: [examples/prompts.md](examples/prompts.md). Full guide: <https://fileclerk.co.uk/docs/developers/mcp>.
 
-## Install
+## Set it up
 
-In Claude Code:
-
-```sh
-/plugin install fileclerk --marketplace fileclerk-uk/fileclerk-plugin
-```
-
-## Use it without the plugin
-
-Add `https://fileclerk.co.uk/mcp` as a remote MCP server in your client. In Claude Code:
-
-```sh
-claude mcp add --transport http fileclerk https://fileclerk.co.uk/mcp
-```
+The guide for each client is at <https://fileclerk.co.uk/docs/developers/mcp>.
 
 ## Not advice
 
