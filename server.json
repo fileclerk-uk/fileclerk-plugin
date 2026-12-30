@@ -9,13 +9,6 @@
     "url": "https://github.com/fileclerk-uk/fileclerk-plugin",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://fileclerk.co.uk/fileclerk-logo.png",
-      "mimeType": "image/png",
-      "sizes": ["512x512"]
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",
